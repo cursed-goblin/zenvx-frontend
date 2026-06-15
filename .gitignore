@@ -1,0 +1,21 @@
+# node/python
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# build artifacts
+/dist/
+/build/
+
+# OS/editor
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# local configs
+.env
+*.log
